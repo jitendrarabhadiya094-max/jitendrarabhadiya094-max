@@ -22,38 +22,35 @@ I'm a Cybersecurity Enthusiast passionate about learning and building practical 
 - 🚀 Building hands-on cybersecurity projects.
 
 ---
-
 ## 🛠️ Skills & Technologies
 
-**Programming**
-- Python
-- HTML
-- Flask
+### 💻 Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-**Operating Systems**
-- Kali Linux
-- Windows 11
-- Linux
+### 🐧 Operating Systems
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
 
-**Cybersecurity Tools**
-- Nmap
-- Wireshark
-- Burp Suite
-- SQLmap
-- Gobuster
+### 🔐 Cybersecurity Tools
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
+![SQLmap](https://img.shields.io/badge/SQLmap-000000?style=for-the-badge)
+![Gobuster](https://img.shields.io/badge/Gobuster-333333?style=for-the-badge)
 
-**Networking**
-- TCP/IP
-- VPN
-- Proxy
-- Network Scanning
+### 🌐 Networking
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
+![VPN](https://img.shields.io/badge/VPN-2E8B57?style=for-the-badge)
+![Proxy](https://img.shields.io/badge/Proxy-607D8B?style=for-the-badge)
 
-**Development Tools**
-- Git
-- GitHub
-- VS Code
+### ⚙️ Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
 
 ## 🚀 My Cybersecurity Projects
 
